@@ -5,7 +5,7 @@
 ## Ouverte
 ###Landsat 8 USGS
 
-Liste des satellites (incomplète):
+* Liste des satellites (incomplète):
     * Landsat 8: 11 spectral bands – Panchromatic band (15m); eight visible, near-infrared, shortwave infrared, and atmospheric correction bands (20m); two thermal infrared bands (100m spatial resolution) 
 
 ####Histoire
