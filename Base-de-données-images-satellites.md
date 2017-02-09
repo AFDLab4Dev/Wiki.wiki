@@ -5,8 +5,9 @@
 ## Ouverte
 ###Landsat 8 USGS
 
-* Liste des satellites (incomplète):
-    * Landsat 8: 11 spectral bands – Panchromatic band (15m); eight visible, near-infrared, shortwave infrared, and atmospheric correction bands (20m); two thermal infrared bands (100m spatial resolution) 
+Liste des satellites (incomplète):
+* Landsat 8: 11 spectral bands – Panchromatic band (15m); eight visible, near-infrared, shortwave infrared, and atmospheric correction bands (20m); two thermal infrared bands (100m spatial resolution) 
+* à continuer...
 
 ####Histoire
 Landsat 8 data is available for anyone to use via Amazon S3. All Landsat 8 scenes from 2015 are available along with a selection of cloud-free scenes from 2013 and 2014. All new Landsat 8 scenes are made available each day, often within hours of production.
