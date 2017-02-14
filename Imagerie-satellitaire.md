@@ -29,7 +29,7 @@ Si l’échelle spatiale des objets étudiés détermine la résolution spatiale
 |MIR|Infra-rouge|
 
 ## HRS - Optique (Haute Résolution)
-* Landsat 8
+Landsat 8
        * Nasa
        * Pan: 15m; 170kmx185km
        * B, V, R, PIR, MIR: 30m; 170x185km
