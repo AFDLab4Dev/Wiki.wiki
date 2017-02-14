@@ -21,12 +21,12 @@ Si l’échelle spatiale des objets étudiés détermine la résolution spatiale
 ## Légendes
 |Abbréviations | Type de bande|
 |---|---|
-        |Pan| Panchromatique|
-       | B| Bleu|
-       | V| Vert|
-       |R| Rouge|
-       |PIR| Proche infra-rouge|
-       |MIR|Infra-rouge|
+|Pan| Panchromatique|
+| B| Bleu|
+| V| Vert|
+|R| Rouge|
+|PIR| Proche infra-rouge|
+|MIR|Infra-rouge|
 
 ## HRS - Optique (Haute Résolution)
 * Landsat 8
